@@ -1,0 +1,8 @@
+This site is not complete, i.e., all the functionalities are not implemented.
+
+Things to complete to push it to the production level:
+	1. Make the footer proper.
+	2. Implement the email functionality.
+	3. After the first prediction, clear the form, and when user enters new data, the new prediction values must come.
+	4. Make sure the line under the predicted values gets coloured w.r.t. the predicted value.
+	5. To make it more complex and larger prj, think of a place where u can implement classification model (use chatGPT to identify the holes where u can use it).
